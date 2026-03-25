@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Galentine 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!-- ===== PAGE 1 : ENVELOPE ===== -->
+<div class="page page1" id="page1">
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="bg2.mp4" type="video/mp4">
+  </video>
+
+  <div class="envelope" onclick="tearEnvelope()">
+    <div class="env-left"></div>
+    <div class="env-right"></div>
+    <div class="env-heart">💌</div>
+  </div>
+
+  <p class="tap-text">Tap to open</p>
+</div>
+
+
+  <!-- ===== FIRST PAGE (GALENTINE QUESTION) ===== -->
+  <div class="page page2" id="page2">
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="bg2.mp4" type="video/mp4">
+  </video>
+
+  <div class="page2-content">
+    <img src="cat.webp" class="page2-sticker" alt="cute cat">
+
+    <h1 class="question-text animate-question">
+      WILL YOU BE MY GALENTINE?
+    </h1>
+
+    <div class="buttons">
+      <button id="yesBtn" onclick="sayYes()">YES</button>
+      <button onclick="noClicked()">NO</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- ===== PAGE 3 ===== -->
+  <div class="page page3" id="page3">
+    <video class="bg-video" autoplay muted loop playsinline>
+    <source src="bg2.mp4" type="video/mp4">
+  </video>
+
+    <video
+  id="page3Video"
+  class="page3-video"
+  playsinline
+  autoplay
+>
+  <source src="meme.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<h1 class="yup-text">
+    Yay...I knew It!!!🫶
+  </h1>
+
+
+<button id="specialBtn" class="heart-button" onclick="openPage4()">
+  Special Message
+</button>
+
+  </div>
+  
+
+  <!-- ===== PAGE 4 ===== -->
+    <div class="page page4" id="page4">
+    <video class="bg-video" autoplay muted loop playsinline>
+    <source src="bg2.mp4" type="video/mp4">
+  </video>
+  
+<audio id="loveAudio" src="love-music.mp3"></audio>
+
+<div class="page4-text">
+  <h1 class="question-text">
+    Hi! It’s Me… Happy Galentine’s Day!💐
+  </h1>
+
+  <p class="page4-para">
+    You are one of the best things that has happened to me in my life.
+    We have been through many ups and downs and still stand strong.
+    Being with you makes me feel happy and whole.
+    I know I’m not very good at expressing my feelings… but always know
+    that you are loved wholly by me.
+    And I hope really soon we can spend time together.
+  </p>
+<h2 class="love-line">
+  I LOVE YOU!!!
+  <span class="emoji">💖</span>
+</h2>
+
+
+  <p class="note">
+    (*agar yeh aapko acha laga ho toh aap mujhe khana khilakar khush kar sakte ho 😁)
+  </p>
+</div>
+
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
